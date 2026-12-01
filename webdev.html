@@ -15,37 +15,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./assets/css/style.css">
     <style>
-        .iframe-preview {
-            width: 100%;
-            height: 270px;
-            overflow: hidden;
-            position: relative;
-            border-radius: 12px;
-            background: #eeeefa;
-        }
-
-        .iframe-preview iframe {
-            width: 600px;
-            height: 600px;
-            border: none;
-            position: absolute;
-            top: -45px;
-            left: 50%;
-            transform: translateX(-50%);
-            transform-origin: top center;
-        }
-
-        .fruit-preview iframe {
-            width: 900px;
-            height: 900px;
-            transform: translateX(-50%) scale(0.67);
-            transform-origin: top center;
-            top: -10px;
-        }
-
         .card {
             background: #eeeefa;
             border: none;
+            overflow: hidden;
         }
 
         .card .h3,
@@ -78,6 +51,56 @@
             box-shadow: 0 22px 44px rgba(75, 107, 242, 0.28);
             background: linear-gradient(135deg, #3458E3 0%, #657CFF 100%);
         }
+
+        .img-container {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .img-container>img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: filter 0.4s ease, transform 0.4s ease;
+        }
+
+        .qr {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            background: rgba(24, 33, 47, 0.25);
+        }
+
+        .qr img {
+            width: 120px;
+            height: 120px;
+            object-fit: contain;
+            background: white;
+            padding: 8px;
+        }
+
+        .qr p {
+            color: white;
+            font-size: 14px;
+            font-weight: 600;
+            margin-top: 12px;
+        }
+
+        .img-container:hover>img {
+            filter: blur(5px);
+            transform: scale(1.05);
+        }
+
+        .img-container:hover .qr {
+            opacity: 1;
+        }
     </style>
 </head>
 
@@ -86,49 +109,52 @@
     <div class="container">
         <div class="row">
             <div class="col-4">
-                <div class="card shadow rounded-5 p-2" style="max-width: 500px; height: 100%;">
-                    <div class="card-body">
-                        <div class="iframe-preview">
-                            <iframe src="https://andreimarnilego.github.io/Web-Dev/Activity%201/index.html"
-                                scrolling="no"></iframe>
+                <div class="card shadow rounded-5" style="max-width: 500px; height: 100%;">
+                    <div class="img-container">
+                        <img src="assets/img/a1.png" class="no-style">
+                        <div class="qr">
+                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://andreimarnilego.github.io/Web-Dev/Activity%201/index.html&color=132d54">
+                            <p>Scan for mobile view</p>
                         </div>
-                        <div class="h3 mt-5 fw-bold">Activity 1</div>
-                        <p class="card-text my-3">A bento layout gallery of the Straw Hat Pirates from an anime series
-                            One
-                            Piece.</p>
-                        <a href="https://andreimarnilego.github.io/Web-Dev/Activity%201/index.html" class="btn card-btn"
-                            target="_blank">View Project</a>
                     </div>
+                    <div class="h3 m-3 fw-bold">Activity 1</div>
+                    <p class="card-text mx-3">A bento layout gallery of the Straw Hat Pirates from an anime series
+                        One
+                        Piece.</p>
+                    <a href="https://andreimarnilego.github.io/Web-Dev/Activity%201/index.html"
+                        class="btn card-btn mx-3 mb-3" target="_blank">View Project</a>
                 </div>
             </div>
 
             <div class="col-4">
-                <div class="card shadow rounded-5 p-2" style="max-width: 500px; height: 100%;">
-                    <div class="card-body">
-                        <div class="iframe-preview fruit-preview">
-                            <iframe src="https://andreimarnilego.github.io/Web-Dev/Activity%202/index.html"
-                                scrolling="no"></iframe>
+                <div class="card shadow rounded-5" style="max-width: 500px; height: 100%;">
+                    <div class="img-container">
+                        <img src="assets/img/a2.png" class="no-style">
+                        <div class="qr">
+                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://andreimarnilego.github.io/Web-Dev/Activity%202/index.html&color=132d54">
+                            <p>Scan for mobile view</p>
                         </div>
-                        <div class="h3 mt-5 fw-bold">Activity 2</div>
-                        <p class="card-text my-3">My Favorite Devil Fruits in One Piece. Implemented with JSON data.</p>
-                        <a href="https://andreimarnilego.github.io/Web-Dev/Activity%202/index.html" class="btn card-btn"
-                            target="_blank">View Project</a>
                     </div>
+                    <div class="h3 m-3 fw-bold">Activity 2</div>
+                    <p class="card-text mx-3">My Favorite Devil Fruits in One Piece. Implemented with JSON data.</p>
+                    <a href="https://andreimarnilego.github.io/Web-Dev/Activity%202/index.html"
+                        class="btn card-btn mx-3 mb-3" target="_blank">View Project</a>
                 </div>
             </div>
 
             <div class="col-4">
-                <div class="card shadow rounded-5 p-2" style="max-width: 500px; height: 100%;">
-                    <div class="card-body">
-                        <div class="iframe-preview fruit-preview">
-                            <iframe src="https://andreimarnilego.github.io/Web-Dev/Activity%203/index.html"
-                                scrolling="no"></iframe>
+                <div class="card shadow rounded-5" style="max-width: 500px; height: 100%;">
+                    <div class="img-container">
+                        <img src="assets/img/a3.png" class="no-style">
+                        <div class="qr">
+                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://andreimarnilego.github.io/Web-Dev/Activity%203/index.html&color=132d54">
+                            <p>Scan for mobile view</p>
                         </div>
-                        <div class="h3 mt-5 fw-bold">Activity 3</div>
-                        <p class="card-text my-3">Dragon Ball Super character gallery. Used API to fetch character data.</p>
-                        <a href="https://andreimarnilego.github.io/Web-Dev/Activity%203/index.html" class="btn card-btn"
-                            target="_blank">View Project</a>
                     </div>
+                    <div class="h3 m-3 fw-bold">Activity 3</div>
+                    <p class="card-text mx-3">Dragon Ball Super character gallery. Used API to fetch character data.</p>
+                    <a href="https://andreimarnilego.github.io/Web-Dev/Activity%203/index.html"
+                        class="btn card-btn mx-3 mb-3" target="_blank">View Project</a>
                 </div>
             </div>
         </div>

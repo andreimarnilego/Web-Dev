@@ -209,7 +209,7 @@ body {
     background: black;
 }
 
-img {
+img:not(.no-style) {
     border-radius: 25px;
 }
 
