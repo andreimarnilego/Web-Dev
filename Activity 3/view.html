@@ -38,7 +38,7 @@
                     color-mix(in srgb, var(--race-color, #244b78) 80%, #172b45) 0%,
                     #172b45 55%,
                     #0b1424 100%);
-        }   
+        }
 
         .form-badge {
             position: absolute;
@@ -102,7 +102,7 @@
             border-color: var(--race-color, #244b78);
             color: #111827;
         }
-        
+
         @media (max-width: 575.98px) {
             .card {
                 border-radius: 10px;
@@ -115,27 +115,25 @@
             }
 
             .form-badge {
-                top: 12px;
-                left: 12px;
+                position: static;
+                display: inline-block;
                 font-size: 0.65rem;
                 padding: 5px 12px;
                 letter-spacing: 0.5px;
+                margin-bottom: 10px;
             }
 
             .hint {
-                bottom: 8px;
-                left: 50%;
-                transform: translateX(-50%);
+                position: static;
+                display: none;
+                transform: none;
+                background: none;
+                color: #9ca3af;
                 font-size: 0.65rem;
-                padding: 5px 8px;
-                max-width: calc(100% - 16px);
-                width: max-content;
+                padding: 8px 12px 12px;
+                text-align: right;
                 white-space: normal;
-                text-align: center;
-                line-height: 1.3;
-                border-radius: 8px;
             }
-
         }
     </style>
 </head>
