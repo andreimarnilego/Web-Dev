@@ -38,6 +38,18 @@
         object-position: 50% 10%;
     }
 
+    @media (max-width: 575.98px) {
+        .card {
+            border-radius: 10px;
+        }
+
+        .card-img-top {
+            height: 190px;
+            object-position: center top;
+            object-position: 50% 5%;
+        }
+    }
+
     .card-body {
         background: linear-gradient(145deg,
                 color-mix(in srgb, var(--race-color, #1f2937) 10%, #1f2937),
@@ -48,12 +60,12 @@
     }
 
     .page-item a {
-        color: aliceblue;
+        color: rgb(52, 52, 52);
     }
 
     #searchInput {
         background: #111827;
-        border: 1px solid #374151;
+        border: 1px solid #513e37;
         color: #fff;
     }
 
@@ -65,17 +77,21 @@
         border-color: #FFB52E;
         color: #FFB52E;
     }
+
+    .form-control::placeholder {
+        color: #6d6d6d;
+    }
 </style>
 
 <body>
     <div class="container-fluid shadow mb-3">
         <div class="row">
-            <div class="col-6">
-                <div class="d-flex flex-row" style="margin-left: 90px;">
+            <div class="col-12 col-md-6">
+                <div class="d-flex flex-row justify-content-center justify-content-md-start ms-md-4 align-items-center">
                     <img src="assets/img/Dragon_Ball_Super.png" class="px-2" style="height: 70px;">
                 </div>
             </div>
-            <div class="col-6 px-5 d-flex justify-content-end">
+            <div class="col-12 col-md-6 px-3 d-flex justify-content-end align-items-center ">
                 <div class="d-flex flex-row rounded-5 p-4" style="width: 100%; max-width: 380px;">
                     <input type="text" placeholder="Enter a character name..." class="form-control rounded-start-pill"
                         id="searchInput">
@@ -167,7 +183,7 @@
                 )?.color || "#244b78";
 
                 elParent.innerHTML += `
-                <div class="col-3 pt-4">
+                <div class="col-6 col-md-3 pt-4">
                 <div class="card" style="--race-color: ` + raceColor + `; cursor: pointer;" onclick="location.href='view.html?id=` + id + `&page=` + page + `'">
                     <img src="`+ image + `" class="card-img-top" alt="` + name + `">
                     <div class="card-body">

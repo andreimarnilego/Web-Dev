@@ -40,6 +40,18 @@
                     #0b1424 100%);
         }
 
+        @media (max-width: 575.98px) {
+        .card {
+            border-radius: 10px;
+        }
+
+        .card-img-top {
+            height: 300px;
+            object-position: center top;
+            object-position: 50% 5%;
+        }
+    }
+
         .form-badge {
             position: absolute;
             top: 16px;
@@ -111,7 +123,7 @@
 
         <div class="panel p-5" id="panel" style="min-height: 600px;">
             <div class="row align-items-center justify-content-center g-5">
-                <div class="col-5">
+                <div class="col-12 col-md-5">
                     <div class="card mx-5" id="card">
                         <div class="form-badge" id="badge">Loading...</div>
                         <img id="image" src="" class="card-img-top" alt="character">
@@ -121,7 +133,7 @@
                     </div>
                 </div>
 
-                <div class="col-6">
+                <div class="col-12 col-md-6 justify-content-start">
                     <div class="h3 fw-bold" id="name"></div>
                     <div class="h5 mb-4 fw-bold" style="color: var(--race-color);" id="race"></div>
 
